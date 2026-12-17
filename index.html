@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Le Baou Garou — le village en 3D</title>
+<meta name="description" content="Un loup-garou en 3D dans un port de pêcheurs : travaille la nuit, traque les Baous, vote le jour. Seul contre des bots ou entre amis.">
+<meta property="og:title" content="Le Baou Garou — le village en 3D">
+<meta property="og:description" content="Travaille la nuit, traque les Baous, vote le jour.">
+<meta property="og:image" content="assets/cards/baou.webp">
+<meta name="theme-color" content="#0a1c2d">
+<link rel="icon" href="assets/logo.png">
+<link rel="preload" href="assets/fonts/fira-sans-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="vig"></div>
+<div id="labels"></div>
+
+<div id="hud" hidden>
+  <div id="phase" class="plaque"><b></b><span></span><i><u></u></i></div>
+  <div id="left">
+    <button id="mycard" title="Voir ma carte (C)"><img alt=""><div><b></b><span></span></div></button>
+    <ul id="todo"></ul>
+  </div>
+  <div id="right">
+    <div class="tools"><button data-do="notes" title="Carnet (Tab)">Carnet</button><button data-do="help" title="Aide (H)">Aide</button><button data-do="mute" title="Son (M)">Son</button></div>
+    <div id="res"></div>
+    <div id="gauge"><span>Phare</span><i><u></u></i></div>
+  </div>
+  <div id="log"></div>
+  <form id="chat" hidden><input maxlength="200" placeholder="Écris ton message, puis Entrée" autocomplete="off"></form>
+  <div id="cross"></div>
+  <button id="prompt" hidden></button>
+  <div id="votebar" hidden></div>
+  <div id="acts"></div>
+  <div id="stick"><i></i></div>
+</div>
+<div id="caption"></div>
+<div id="toasts"></div>
+<div id="cardui"></div>
+<div id="mini" hidden></div>
+<div id="dialog" hidden></div>
+<div id="screen"></div>
+<noscript>Ce jeu a besoin de JavaScript.</noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
