@@ -23,6 +23,8 @@ Puis ouvrir http://localhost:8123. `npm test` fait jouer 600 parties entre bots 
 
 Les joueurs sont reliés directement entre navigateurs (WebRTC) grâce au serveur de mise en relation public de [PeerJS](https://peerjs.com). C'est l'onglet de l'hôte qui fait tourner la partie : il doit rester ouvert.
 
+Il n'y a pas de serveur relais : sur certains réseaux stricts (entreprise, 4G), la liaison directe peut échouer. Sur un même Wi-Fi, le navigateur peut demander l'accès au réseau local : il faut l'autoriser.
+
 ## Bibliothèques
 
 three.js (MIT), PeerJS (MIT), Fira Sans Condensed (SIL OFL). Leurs licences sont dans `vendor/` et `assets/fonts/`.
